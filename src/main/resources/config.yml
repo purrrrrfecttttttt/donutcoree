@@ -1,0 +1,45 @@
+prefix: "&d&lDonut &8» &7"
+server-ip: "play.yourserver.net"
+scoreboard-title: "&d&lDONUT SMP"
+
+starting-balance: 1000
+kill-reward: 250
+
+shards:
+  playtime-minutes: 10   # online players earn 1 shard every X minutes
+  playtime-amount: 1
+
+rtp:
+  world: "world"
+  min-distance: 500
+  max-distance: 8000
+  cooldown-seconds: 30
+
+# /sell prices per single item (Bukkit material names)
+sell-prices:
+  COAL: 2
+  IRON_INGOT: 6
+  GOLD_INGOT: 10
+  COPPER_INGOT: 2
+  LAPIS_LAZULI: 3
+  REDSTONE: 2
+  DIAMOND: 50
+  EMERALD: 30
+  NETHERITE_SCRAP: 200
+  NETHERITE_INGOT: 900
+  WHEAT: 2
+  CARROT: 1
+  POTATO: 1
+  SUGAR_CANE: 2
+  PUMPKIN: 3
+  MELON_SLICE: 1
+  BONE: 4
+  GUNPOWDER: 6
+  ENDER_PEARL: 25
+  BLAZE_ROD: 20
+  STRING: 3
+  SPIDER_EYE: 3
+  ROTTEN_FLESH: 1
+  OAK_LOG: 1
+  COBBLESTONE: 0.2
+  OBSIDIAN: 8

@@ -1,0 +1,31 @@
+name: DonutCore
+version: '${project.version}'
+main: com.donutcore.DonutCore
+api-version: '1.21'
+description: DonutSMP-style economy, shards, sell, baltop, rtp and scoreboard.
+commands:
+  balance:
+    aliases: [bal, money]
+    description: Check your balance
+  pay:
+    description: Pay another player
+    usage: /pay <player> <amount>
+  baltop:
+    description: Richest players
+  sell:
+    description: Sell items (hand | all)
+    usage: /sell <hand|all>
+  worth:
+    description: Check the sell price of the item in your hand
+  shards:
+    description: Check your shards
+  rtp:
+    aliases: [wild]
+    description: Random teleport
+  donutcore:
+    aliases: [dc]
+    description: Admin commands
+    permission: donutcore.admin
+permissions:
+  donutcore.admin:
+    default: op
